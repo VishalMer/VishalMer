@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+Scalable+Full-Stack+Web+Applications+%F0%9F%9A%80;Google+Student+Ambassador+2026+%E2%9C%A8;Smart+India+Hackathon+2026+%E2%80%94+Team+Tech+Titans+%F0%9F%8F%86;Solving+DSA+in+Java+on+LeetCode+%26+Unstop+%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+Scalable+Full-Stack+Web+Applications+%F0%9F%9A%80;Google+Student+Ambassador+2026+%E2%9C%A8;Crafting+Clean+Architecture+%26+Modern+UI+%E2%9A%A1" alt="Typing SVG" />
 </div>
 
 <!-- Status Badges -->
@@ -25,12 +25,11 @@
 const vishalMer = {
   education: "Master of Computer Applications (MCA) @ RK University, Rajkot",
   ambassador: "Google Student Ambassador 2026",
-  hackathons: ["Smart India Hackathon (SIH) 2026 — Team Tech Titans"],
   coreStack: {
     frontend: ["React", "TypeScript", "JavaScript", "HTML5", "CSS3"],
     backend: ["Node.js", "Express.js", "ASP.NET", "C#"],
     databases: ["MongoDB Atlas", "SQL Server", "MySQL"],
-    dsaAndCore: ["Java (OOP, Swing/AWT, DSA)", "Kotlin", "Python"],
+    otherLanguages: ["Java", "Kotlin", "Python"],
   },
   currentlyBuilding: ["Medimax 2.0", "DeskSync"],
   openTo: "Full-Stack Internships, Open-Source Collaborations & Freelance Projects",
